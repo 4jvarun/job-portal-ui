@@ -149,12 +149,15 @@ const Footer = () => {
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a
-                title="We use cookies to improve your experience, remember your preferences, and analyze site traffic."
-                className="group relative hover:text-white transition-colors duration-300"
-              >
+              <a className="group relative hover:text-white transition-colors duration-300">
                 <span className="relative z-10">Cookie Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <div className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-3 w-64 -translate-x-1/2 rounded-lg bg-gray-900 border border-gray-700 px-4 py-3 text-xs leading-relaxed text-gray-200 opacity-0 shadow-xl transition-opacity duration-300 group-hover:opacity-100">
+                  We use cookies to improve your experience, remember your
+                  preferences, and analyze site traffic. By continuing to use
+                  JobPortal, you agree to our use of cookies.
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-gray-900"></div>
+                </div>
               </a>
               <Link
                 to="/contact"
